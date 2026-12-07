@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --fc-navy: #051636;
+    --fc-blue: #1D4E9E;
+    --fc-blue-hover: #163E80;
+    --fc-tint: #EBF2FC;
+    --fc-surface: #F8FAFD;
+    --fc-border: #E2E8F0;
+    --fc-green: #16A34A;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+.font-brand-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
